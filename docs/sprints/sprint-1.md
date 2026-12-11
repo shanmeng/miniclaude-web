@@ -7,12 +7,15 @@ read-only agent end to end.
 
 ## Backlog
 
-Each item becomes a GitHub issue with its acceptance criteria from `docs/PRD.md`.
+Each item becomes a GitHub issue with its acceptance criteria from `docs/PRD.md`, assigned to the
+[Sprint 1 milestone](https://github.com/shanmeng/miniclaude-web/milestone/1) (due Dec 12).
+Sprint 2 items go to the [Sprint 2 milestone](https://github.com/shanmeng/miniclaude-web/milestone/2),
+whose plan is written after this sprint's retrospective.
 
 | # | Item | PRD | Notes |
 |---|---|---|---|
-| 1 | Scaffold, CLAUDE.md, PRD, architecture | — | This commit |
-| 2 | CI: lint, Prettier, typecheck, unit tests, `npm audit`, Gitleaks, Semgrep | — | Based on the lecture's workflow (`MiniClaude/docs/p3/course-notes.md`) |
+| 1 | Scaffold, CLAUDE.md, PRD, architecture | — | `617460f` |
+| 2 | CI: lint, Prettier, typecheck, unit tests, `npm audit`, Gitleaks, Semgrep | [#1](https://github.com/shanmeng/miniclaude-web/issues/1) | Based on the lecture's workflow (`MiniClaude/docs/p3/course-notes.md`) |
 | 3 | Vercel project, preview per PR, production on `main` | — | Needs Vercel account |
 | 4 | Rule parsing | F1 | TDD |
 | 5 | Decision precedence | F2 | TDD + fast-check |

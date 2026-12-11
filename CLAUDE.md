@@ -32,13 +32,21 @@ architecture before designing any feature:
 ```bash
 npm install
 npm run dev        # http://localhost:3000
-npm run lint
+npm run lint             # ESLint (with eslint-config-prettier)
+npm run format           # Prettier --write; format:check in CI
+npm run typecheck        # next typegen (route types) + tsc --noEmit
+npm test                 # Vitest
+npm run test:coverage    # Vitest + v8 coverage, 70% thresholds
 npm run build
 ```
 
-Add each new script here when it lands (typecheck, test, e2e, mutation).
+Add each new script here when it lands (e2e, mutation).
 
-**Done means:** lint, typecheck and tests green, and the security checklist below holds.
+CI (`.github/workflows/ci.yml`) runs on every push and PR to `main`: lint, format check,
+typecheck, tests with coverage, `npm audit --audit-level=high`, Gitleaks and Semgrep.
+
+**Done means:** lint, format check, typecheck and tests green in CI, and the security checklist
+below holds.
 
 ## Coding conventions
 

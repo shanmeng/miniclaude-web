@@ -1,0 +1,7 @@
+.next/
+coverage/
+node_modules/
+package-lock.json
+next-env.d.ts
+# Docs are hand-wrapped Markdown; keep Prettier off them to avoid table churn.
+*.md
