@@ -34,7 +34,7 @@ npm install
 npm run dev        # http://localhost:3000
 npm run lint             # ESLint (with eslint-config-prettier)
 npm run format           # Prettier --write; format:check in CI
-npm run typecheck        # tsc --noEmit
+npm run typecheck        # next typegen (route types) + tsc --noEmit
 npm test                 # Vitest
 npm run test:coverage    # Vitest + v8 coverage, 70% thresholds
 npm run build
